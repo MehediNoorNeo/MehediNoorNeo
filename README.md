@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # Hi there, I'm Mehedi Hasan 👋
@@ -101,6 +102,14 @@ I enjoy developing intelligent applications, experimenting with machine learning
 
 ---
 
+## 🆕 Latest GitHub Repositories
+
+<!-- REPOSITORIES:START -->
+Loading latest repositories...
+<!-- REPOSITORIES:END -->
+
+---
+
 ## 📚 Currently Learning
 
 - Transformer Architecture and Attention Mechanisms
@@ -151,3 +160,11 @@ I enjoy developing intelligent applications, experimenting with machine learning
 ⭐ Thanks for visiting my profile!
 
 </div>
+
+---
+
+## 🔄 Profile Update
+
+<!-- LAST_UPDATED:START -->
+Automatically updated by GitHub Actions.
+<!-- LAST_UPDATED:END -->
