@@ -105,7 +105,11 @@ I enjoy developing intelligent applications, experimenting with machine learning
 ## 🆕 Latest GitHub Repositories
 
 <!-- REPOSITORIES:START -->
-Loading latest repositories...
+- **[IMDB-Sentiment-Intelligence](https://github.com/MehediNoorNeo/IMDB-Sentiment-Intelligence)** — An ANN-based Deep Learning application built with PyTorch and Streamlit for classifying seven date fruit varieties. Features a trained neural network classifier, batch prediction from CSV files, interactive exploratory data analysis (EDA), and comprehensive model evaluation with accuracy, loss curves, confusion matrix, and classification metrics. | Python | ⭐ 0
+- **[Mario-Playing-RL](https://github.com/MehediNoorNeo/Mario-Playing-RL)** — yTorch Double DQN agent trained to play Super Mario Bros (1-1), built for headless GPU training and local Pygame evaluation. | Python | ⭐ 0
+- **[CIFAR10-CNN-Image-Classification](https://github.com/MehediNoorNeo/CIFAR10-CNN-Image-Classification)** — A deep learning project implementing a Convolutional Neural Network (CNN) using PyTorch to classify images from the CIFAR-10 dataset into 10 object categories. Includes data preprocessing, model training, performance evaluation, training loss visualization, and confusion matrix analysis. | Jupyter Notebook | ⭐ 0
+- **[DateSense-AI](https://github.com/MehediNoorNeo/DateSense-AI)** — An AI-powered date fruit classification and agricultural research dashboard built with PyTorch and Streamlit. Features ANN-based classification of seven date fruit varieties, batch CSV prediction, interactive dataset analytics, and model performance evaluation. | Python | ⭐ 0
+- **[FlappyBird-RL](https://github.com/MehediNoorNeo/FlappyBird-RL)** — A Deep Reinforcement Learning project implementing Deep Q-Network (DQN) to train an AI agent to play Flappy Bird using PyTorch and Gymnasium.  Python PyTorch Deep RL DQN Gymnasium | Python | ⭐ 0
 <!-- REPOSITORIES:END -->
 
 ---
@@ -166,5 +170,5 @@ Loading latest repositories...
 ## 🔄 Profile Update
 
 <!-- LAST_UPDATED:START -->
-Automatically updated by GitHub Actions.
+Last successfully updated: **28 December 2026, 19:41 UTC**
 <!-- LAST_UPDATED:END -->
